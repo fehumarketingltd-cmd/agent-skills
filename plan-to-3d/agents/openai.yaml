@@ -1,0 +1,4 @@
+interface:
+  display_name: "Plan to 3D"
+  short_description: "Reconstruct measured interiors from plans, video and photos"
+  default_prompt: "Use $plan-to-3d to reconstruct the attached space, match its proportions and deliver a verified editable 3D model."
